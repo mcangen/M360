@@ -1,0 +1,9 @@
+﻿Pon aquí tu música: canciones sueltas o carpetas.
+
+Formatos: MP3, M4A (AAC) y FLAC.
+Portadas: la incluida en cada canción o, si no tiene, una imagen cover.jpg, folder.jpg, front.jpg o portada.jpg
+(también PNG) en la misma carpeta. Máximo 2048 x 2048 píxeles y 8 MB.
+
+En M360: Biblioteca > Mi música. Si cambias algo, elige otra vez Biblioteca en la barra lateral.
+
+En el disco interno, cada nombre admite hasta 42 caracteres, contando la extensión.

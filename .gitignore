@@ -1,0 +1,47 @@
+# builds
+client/build*/
+site/dist/
+client/x360/shaders_bundle.*
+bench/console-decode/build/
+bench/console-decode/media/
+*.xex
+__pycache__/
+.venv/
+# personal / machine-specific (never published)
+.work/
+design/
+server/config.json
+server/.yt-dlp-cache/
+cast/node_modules/
+cast/.node-persist/
+**/server.txt
+**/net_log.txt
+**/audio.txt
+**/nest.txt
+**/nest-owner.json
+**/nest-owner.json.tmp
+**/marca.txt
+*.log
+
+**/yt-console-account.json
+**/yt-console-account.json.tmp
+**/cast-device.txt
+**/cast-device.txt.tmp
+**/cast-screen.txt
+**/cast-screen.txt.tmp
+**/settings.txt
+**/settings.tmp
+**/quality.txt
+**/yt-base.js
+**/yt-base.js.tmp
+**/yt-base.idx
+**/yt-base.idx.tmp
+
+**/local-library.json
+**/local-library.json.tmp
+dist/
+
+**/m360-data.json*
+
+# M360
+**/m360-musica.json*

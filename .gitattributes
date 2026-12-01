@@ -1,0 +1,5 @@
+# Finales de línea de Linux en todos los sistemas: los scripts se ejecutan dentro de Docker.
+* text=auto eol=lf
+*.ttf binary
+*.jpg binary
+*.png binary
